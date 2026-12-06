@@ -23,6 +23,8 @@ Pulse timing uses `millis()` instead of `delay()`, so the Bluetooth link is serv
 
 ## Wiring
 
+![Wiring diagram: Nano 33 BLE pin D2 goes through a 1 kΩ resistor to the console's heart-rate signal pin, GND goes to console GND, the console's VCC pin is left unconnected, and the Nano is powered from USB](docs/wiring.svg)
+
 | Nano 33 BLE | Console's receiver connector |
 |---|---|
 | D2 → 1 kΩ resistor → | Heart-rate signal (receiver OUT) |
