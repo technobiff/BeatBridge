@@ -1,0 +1,8 @@
+# Local backups
+*.orig
+
+# macOS
+.DS_Store
+
+# Build output
+build/
