@@ -79,3 +79,7 @@ Replace the port with your board's port; `arduino-cli board list` shows it. If t
 ## Status
 
 Builds and runs on a Nano 33 BLE Rev2. Testing on the rower is in progress.
+
+## License
+
+Public domain under [The Unlicense](LICENSE). Use, copy, modify, sell or redistribute it for any purpose, with no conditions and no attribution needed.
